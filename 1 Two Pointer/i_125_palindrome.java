@@ -8,13 +8,14 @@ class i_125_palindrome{
         System.out.println(ans);
     }
     static boolean isPalindrome(String s){
-         int n=s.length();
+       int n=s.length();
        List<String> a=new ArrayList<>();
 
+       
        // Cleaning The Array
        for(int i=0; i<n; i++){
           char c=s.charAt(i);
-          if((c>64 && c<91) || (c>96 &&c<123)){
+          if((c>64 && c<91) || (c>96 &&c<123) || (c>47 &&c<58)){
             if(c>64 && c<91){
                 c=(char)(c+32);
             }
@@ -36,11 +37,9 @@ class i_125_palindrome{
           right--;
        }
 
-       
-
        // Createing Reverse String
        String Reverse=String.join("",a);
-         
+       
        if(Original.equals(Reverse)){
           return true;
        }
